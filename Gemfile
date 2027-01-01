@@ -2,6 +2,7 @@ source 'https://rubygems.org'
 
 gem 'jekyll', '~> 4.4.0'
 gem 'jekyll-theme-ilotus', git: 'https://github.com/ik0r/jekyll-theme-iLotus'
+gem 'bigdecimal'
 
 group :jekyll_plugins do
   gem 'jekyll-feed', '~> 0.18.0'
