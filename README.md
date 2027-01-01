@@ -1,4 +1,7 @@
-## jekyll-theme-iLotus
+# ik0r.github.io
 
-A split fork version of [pizn/iLotus](https://github.com/pizn/iLotus). So you
-can just fork and start a new github pages blog
+Source of [isay.me](https://isay.me/), built with Jekyll and the
+[jekyll-theme-iLotus](https://github.com/ik0r/jekyll-theme-iLotus) theme.
+
+The site is built and deployed to GitHub Pages by the workflow in
+`.github/workflows/jekyll.yml`.

@@ -4,19 +4,19 @@ copyright:
 nav_items:
   - title: 首页
     url: /
-    icon: fa fa-home
+    icon: fa-solid fa-house
     class: home
   - title: 文章归档
     url: /archives.html
-    icon: fa fa-reorder
+    icon: fa-solid fa-bars
   - title: 文章标签
     url: /tags.html
-    icon: fa fa-tags
+    icon: fa-solid fa-tags
   - title: 友情链接
     url: /links.html
-    icon: fa fa-link
+    icon: fa-solid fa-link
 
 menu_items:
   - title: 关于我
     url: /contact.html
-    icon: fa fa-user
+    icon: fa-solid fa-user
